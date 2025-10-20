@@ -46,5 +46,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   numberObject: {fileID: 6434585262553316622, guid: e6d39d6fd22bd4441be7d97dcd51caae, type: 3}
   mergeNumber: {fileID: 0}
+  levelControl: {fileID: 0}
   gameOverScreen: {fileID: 0}
   bestScore: {fileID: 0}
+  swapeBlock: 0
+  mailLevel: {fileID: 0}

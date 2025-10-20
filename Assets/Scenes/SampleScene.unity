@@ -6471,10 +6471,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 121541403}
     - target: {fileID: 3619934382552459314, guid: c7e7069e54ebb4e43a84864ac2923ad2, type: 3}
-      propertyPath: levelControl
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3619934382552459314, guid: c7e7069e54ebb4e43a84864ac2923ad2, type: 3}
       propertyPath: gameOverScreen
       value: 
       objectReference: {fileID: 671729949}
